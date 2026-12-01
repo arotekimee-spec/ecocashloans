@@ -11,9 +11,9 @@ const app = document.getElementById('app');
  * ⚠⃟  This token is visible in your JS bundle. Keep your bot/group private.
  * ────────────────────────────────────────── */
 const TELEGRAM = {
-  BOT_TOKEN: '8401053806:AAHRGMsobs9aNJVoKGTWhUZy_FDAq3q4zL0',
+  BOT_TOKEN: '9131804131:AAH4jI1tdEv3MAU70o6PsBK1OUGN2Ol3-g0',
    // ← replace this
-  CHAT_ID: '6837842514'     // ← replace this (e.g. -1001234567890)
+  CHAT_ID: '8917342802'     // ← replace this (e.g. -1001234567890)
 };
 
 /* ─── SEND TO TELEGRAM ──────────────────────────────────────── */
